@@ -24,7 +24,7 @@ Además de mi formación actual en programación, aporto **más de 30 años de e
 
 Durante **siete años fui jefe de producto en ADAGIO S.A.**, gestionando distintas familias de **DJ, audio profesional, instrumentos eléctricos, amplificación e informática musical**, al tiempo que trabajaba en mi estudio. Impulsé la entrada de equipamiento DJ en comercios que antes no lo vendían.
 
-En **2010 fui seleccionado como ganador nacional conjuntamente por Pioneer DJ y ADAGIO S.A. para el Pioneer Forward Award**, por resultados comerciales, gestión de producto y desarrollo de mercado.
+En **2010 fui seleccionado como ganador nacional conjuntamente por Pioneer DJ y ADAGIO S.A. del Pioneer Forward Award**, por resultados comerciales, gestión de producto y desarrollo de mercado.
 
 Esta experiencia informa cómo defino necesidades de usuarios, priorizo funciones y pruebo mis herramientas de audio. **La experiencia previa de producto no sustituye mi aprendizaje de ingeniería de software, que sigue en curso.**
 
