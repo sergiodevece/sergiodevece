@@ -1,119 +1,41 @@
-<div align="center">
+# Sergio Devece · SerxDev
 
-# Hola, soy Sergio Devece · SerxDev 👋
+**Productor musical, creador de VITALAB y estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM).** Desarrollo proyectos tecnológicos con asistencia de IA, desde procesadores de audio hasta software empresarial.
 
-### Productor musical · Estudiante de DAM · Creador de herramientas de audio - AI engineering 
+Mi punto de partida es el estudio: más de 30 años en producción, grabación, mezcla y mastering, y alrededor de 100 trabajos discográficos documentados en distintos roles. Durante siete años fui jefe de producto en ADAGIO S.A. En 2010 recibí el Pioneer Forward Award, otorgado conjuntamente por Pioneer DJ y ADAGIO S.A. La experiencia de producto me ayuda a definir qué necesita una herramienta; en DAM sigo aprendiendo a construirla y validarla mejor.
 
-Más de 30 años de experiencia en música, producción, mezcla y mastering, ahora también aplicados al desarrollo de software.
+[Portfolio · serxdev.org](https://serxdev.org/) · [LinkedIn](https://www.linkedin.com/in/sergiodevece) · [La Muñeca de Sal](https://lamunecadesal.bandcamp.com/)
 
-Construyo **instrumentos web, plugins de audio y un DAW nativo** dentro de **Vitalab / VitaPlug**, mientras estudio **Desarrollo de Aplicaciones Multiplataforma en DIGITECH**.
+## VITALAB
 
-**Criterio musical, desarrollo asistido por IA y aprendizaje desde la práctica.**
+VITALAB es mi iniciativa independiente de ingeniería, investigación y desarrollo tecnológico.
 
-[**Portfolio · serxdev.org**](https://serxdev.org) · [Probar VOLT/16](https://volt-16-live-drum-machine-synth-bass.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/sergiodevece) · [Explorar VitaDAW](https://github.com/sergiodevece/VITADAW) · [Conocer HARMOHIT MASTER](https://github.com/sergiodevece/VitaPlug-HARMOHIT-MASTER)
+- **Audio Pro · área activa.** Professional reúne procesadores VitaPlug para producción, mezcla y mastering. Experimental explora DSP y formas alternativas de trabajar con el sonido. VitaDAW es un proyecto de largo recorrido.
+- **Business · área activa.** Diseño software para digitalizar procesos y simplificar la gestión. Cuando se incorpora IA, la IA interpreta, el software calcula y el humano decide.
+- **Private Systems · línea estratégica futura.** Infraestructura privada, IA local, sistemas on-premises y continuidad operativa.
+- **Research Lab · línea transversal futura.** Evaluación de algoritmos, modelos, herramientas y métodos de ingeniería.
 
-📍 Valencia, España
+**Tecnología creada desde la experiencia humana real. Hecho para ti, no para todos.**
 
-</div>
+## Proyectos seleccionados
 
----
-
-## 💼 Trayectoria profesional y experiencia de producto
-
-Además de mi formación actual en programación, aporto **más de 30 años de experiencia en audio** y **alrededor de 100 trabajos discográficos documentados**, con funciones de producción, grabación, mezcla y/o mastering según el proyecto.
-
-Durante **siete años fui jefe de producto en ADAGIO S.A.**, gestionando distintas familias de **DJ, audio profesional, instrumentos eléctricos, amplificación e informática musical**, al tiempo que trabajaba en mi estudio. Impulsé la entrada de equipamiento DJ en comercios que antes no lo vendían.
-
-En **2010 fui elegido como ganador nacional conjuntamente por Pioneer DJ y ADAGIO S.A. del Pioneer Forward Award**, por resultados comerciales, gestión de producto y desarrollo de mercado.
-
-Esta experiencia informa cómo defino necesidades de usuarios, priorizo funciones y pruebo mis herramientas de audio. **La experiencia previa de producto no sustituye mi aprendizaje de ingeniería de software, que sigue en curso.**
-
-## 🎛️ VitaDAW · Proyecto de largo recorrido
-
-**[Estación de trabajo de audio nativa en C++20 y JUCE](https://github.com/sergiodevece/VITADAW)**, nacida de necesidades reales de producción musical.
-
-Incluye reproducción de varias pistas, grabación mono/estéreo sobre una pista armada, monitorización de entrada, edición no destructiva con formas de onda y Undo/Redo, transporte musical y routing con buses y envíos.
-
-El núcleo portable se prueba sin hardware; la integración con dispositivos se contrasta también mediante pruebas físicas. El trabajo actual se centra en la **fiabilidad de la grabación y el ciclo de vida del dispositivo de audio**.
-
-**Estado:** en desarrollo, sin versión estable para usuarios. El alojamiento de plugins externos y el MIDI avanzado forman parte de la visión futura. El README del proyecto recoge las capacidades, validaciones y limitaciones actuales.
-
-`C++20` · `JUCE` · `CMake` · `CTest` · `Audio en tiempo real`
-
-## 🥁 VOLT/16 · Groovebox en el navegador
-
-**Batería de inspiración 808, bajo monofónico y sintetizador J-4 de cuatro voces**, con secuenciadores de 16 pasos, arpegiador ARP-5, mezcla, efectos por canal y controles para directo. El sonido se genera con Web Audio API.
-
-[**Abrir la demo**](https://volt-16-live-drum-machine-synth-bass.netlify.app/) · [Código y documentación](https://github.com/sergiodevece/VOLT-16)
-
-[![VOLT/16: interfaz real del secuenciador de batería en la demo web](assets/volt16-drums.jpg)](https://volt-16-live-drum-machine-synth-bass.netlify.app/)
-
-*Captura de la demo web · 28 de octubre de 2026.*
-
-<details>
-<summary>Ver el sintetizador J-4 y el arpegiador ARP-5</summary>
-
-![VOLT/16: interfaz real del J-4 polifónico, teclado, arpegiador y controles de síntesis](assets/volt16-j4.jpg)
-
-*Captura de la demo web · 28 de octubre de 2026.*
-
-</details>
-
-**Estado:** demo funcional en evolución, orientada principalmente a escritorio; compatibilidad y rendimiento sujetos al navegador y al dispositivo.
-
-`JavaScript` · `Web Audio API` · `HTML` · `CSS` · `PWA`
-
-## 🔊 VitaPlug · Procesadores para mezcla y mastering
-
-Herramientas de audio desarrolladas con **C++ y JUCE**, guiadas por la escucha en estudio y contrastadas con pruebas técnicas.
-
-| Proyecto | Enfoque | Estado documentado |
+| Proyecto | Qué explora | Estado |
 | --- | --- | --- |
-| [**HARMOHIT MASTER**](https://github.com/sergiodevece/VitaPlug-HARMOHIT-MASTER) | Modelado espectral, excitación y DRIVE 670 con compresión y coloración; procesamiento estéreo y Mid/Side. | Versión de desarrollo, probada como AU en Logic sobre Apple Silicon. |
-| [**HARMOHIT MIX**](https://github.com/sergiodevece/VitaPlug-HARMOHIT) | Modelado espectral, excitación aural y drive para pistas y buses. | Proyecto en desarrollo; el repositorio distingue el editor implementado y las referencias visuales. |
-| [**Gainer80**](https://github.com/sergiodevece/vitaplug-gainer80) | Ganancia, realce de graves a 80/160 Hz y medidores VU de entrada y salida. | Base de desarrollo v0.1.0, con validación AU en Logic y comprobaciones adicionales pendientes por plataforma y formato. |
-| **LAB2C** | Compresor de inspiración valvular; interfaz y validaciones en evolución. | En desarrollo. Documentación descriptiva; código de trabajo privado. |
-| **LABQ8** | Ecualizador paramétrico de ocho bandas, dinámica por bandas de campana y analizador espectral. | En desarrollo; interfaz y smoke tests internos realizados, sin lanzamiento público. |
+| **Brisa Técnica** | Agenda, visitas, partes y revisión económica para una empresa ficticia de climatización. Python, Django y SQLite, sin IA integrada. | MVP local con 79 pruebas automatizadas, 28 casos sintéticos y una prueba humana exploratoria. AF-12 y aceptación empresarial pendientes. |
+| [**VOLT/16**](https://github.com/sergiodevece/VOLT-16) | Groovebox de navegador con síntesis mediante Web Audio. | [Demo funcional](https://volt-16-live-drum-machine-synth-bass.netlify.app/), orientada principalmente a escritorio. |
+| [**SEMPRE AMUNT**](https://github.com/sergiodevece/sempre-amunt-web) | Diario deportivo para Lenguajes de Marcas, con generación de páginas y SEO técnico. | Proyecto de DAM con [web disponible](https://area-mestalla.lamunecadesal.chatgpt.site/). |
+| [**VitaDAW**](https://github.com/sergiodevece/VITADAW) | Estación de trabajo de audio nativa en C++ y JUCE. | En desarrollo, sin versión estable para usuarios. |
 
-[![HARMOHIT MASTER: render del editor real de la versión de desarrollo v0.2.0](https://github.com/sergiodevece/VitaPlug-HARMOHIT-MASTER/blob/main/Documentation/screenshots/HARMOHIT_MASTER_v0.2.0_editor_render_1520x760.png?raw=true)](https://github.com/sergiodevece/VitaPlug-HARMOHIT-MASTER)
+**Audio Pro · seis proyectos emblemáticos, sin orden de calidad:** [LAB2576C](https://github.com/sergiodevece/LAB2576C) (MORPH VCA/FET), [Impossible Spaces](https://github.com/sergiodevece/reverb_au_espacios_imposibles) (reverberación experimental), **LAB-RC** (perspectivas virtuales e IR sintéticas), **LAB2C** (compresión óptica), **LABQ8** (EQ dinámico) y **LAB-L8** (control DSP y piloto del VEF). La validación del AU de LAB-L8 en macOS no se extiende a otros formatos. El catálogo también incluye [HARMOHIT MASTER](https://github.com/sergiodevece/VitaPlug-HARMOHIT-MASTER).
 
-*HARMOHIT MASTER v0.2.0 · Render del componente editor real, publicado en el repositorio; no es una captura dentro de Logic.*
+Llevant Escena, un primer experimento de presupuestación audiovisual, permanece en pausa.
 
-Los requisitos, formatos, condiciones de uso y límites de compatibilidad se detallan en cada repositorio.
+## Cómo trabajo
 
-## 🧪 Más herramientas y aprendizaje
+Yo dirijo el producto y tomo las decisiones de aceptación. Compañero (ChatGPT) ayuda con arquitectura y validación, Doty coordina y conserva la documentación, y Codex implementa y automatiza pruebas. Los auditores externos son un papel separado y se incorporan si se verifican sus condiciones de acceso e independencia.
 
-| Proyecto | Qué aporta | Enlaces |
-| --- | --- | --- |
-| **VLA-73 Mastering Analyzer** | Análisis orientativo de mezcla y mastering en navegador, medidores e informe PDF. | [Código](https://github.com/sergiodevece/vla73-vitalab-audio-mastering-analizer) · [Demo v3](https://vla-73-mastering-vitalab-audio-v3.netlify.app/) |
-| **Studio Boss** | Seguimiento gamificado de sesiones creativas, progreso y descansos, con persistencia local. | [Código](https://github.com/sergiodevece/studio-boss) · [Demo](https://vitalab-gestor-habitos-compositor.netlify.app/) |
-| **Vitalab Learning Lab / Audio Meter Studio** | Laboratorio de aprendizaje que incluye un medidor de entrada de audio con vistas de onda y espectro. | [Código y aprendizajes](https://github.com/sergiodevece/vitalab-learning-lab) |
+El **VITALAB Engineering Framework (VEF 0.1)** es un método experimental. Propone seis pasos de revisión: arquitectura, prototipo, validación técnica, auditoría, aceptación humana y autorización de entrega. Ya aplicamos pruebas, control de versiones y revisión separada en proyectos; la metodología completa sigue en evaluación.
 
-## 🧰 Habilidades y tecnologías
+El **Observatorio de Ingeniería VITALAB** archiva hallazgos, límites y aprendizajes. Investigar no autoriza a implementar. El [piloto público de un compresor](https://github.com/sergiodevece/experimento-ai-engineering-sol6.1-vs-opus5.5) compara tres condiciones de trabajo; no aísla el efecto del modelo ni establece un ranking general.
 
-| Área | Experiencia y herramientas |
-| --- | --- |
-| **Experiencia musical** | Producción, composición, bajo, mezcla, mastering y evaluación mediante escucha crítica. |
-| **Utilizadas en los proyectos de audio** | C++17/20, JUCE, CMake, CTest y DSP. |
-| **Utilizadas en los proyectos web** | JavaScript, HTML, CSS, Web Audio API, Canvas y localStorage. |
-| **Desarrollo y publicación** | Git, GitHub, GitHub Actions y Netlify. |
-| **En formación** | Python, Java, SQL, XML, bases de datos y fundamentos de arquitectura y testing. |
-
-Las tecnologías utilizadas describen el trabajo de los proyectos; mi formación como programador sigue en curso.
-
-## 🧭 Cómo trabajo con IA
-
-Dirijo el producto desde la experiencia profesional y musical: defino necesidades, prioridades y criterios de aceptación, reviso resultados y realizo las pruebas de escucha y/o de uso con dispositivos reales.
-
-Utilizo **ChatGPT, VS Code, Claude Code y Codex** para planificar, investigar, implementar, depurar y revisar, según lo que requiera cada tarea. El proceso combina cambios acotados, control de versiones, pruebas automatizadas y documentación de las decisiones y los límites conocidos.
-
-Mi objetivo es **entender cada vez mejor lo que construyo** y convertir cada proyecto en aprendizaje técnico que pueda aplicar al siguiente.
-
----
-
-<div align="center">
-
-**Tecnología creada desde la experiencia humana real.**<br>
-Construir · Escuchar · Comprobar · Aprender
-
-</div>
+**Tecnologías de proyecto:** C++ y JUCE para audio; HTML, CSS, JavaScript y Web Audio para web; Python, Django y SQLite en el piloto empresarial. **En formación:** Java, SQL, XML, programación y fundamentos de arquitectura y pruebas.
